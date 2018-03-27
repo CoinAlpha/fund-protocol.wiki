@@ -6,7 +6,7 @@ CoinAlpha is a platform that connects investors with tokenized hedge funds.
 
 * **Fund protocol** (github.com/CoinAlpha/fund-protocol): An Ethereum-based protocol for creating tokenized hedge funds.
 * **Investor portal** (investors.coinalpha.com): a web app that enables investors to discover, invest in and manage a portfolio of tokenized hedge funds.
-* **CoinAlpha Falcon Fund** (TBD): The first CoinAlpha fund that utilizes the protocol.  Falcon is a machine learning-based automated trading bot for Bitcoin, Ethereum, and Litecoin.
+* **Fund** (TBD): A fund that utilizes the protocol.
 * **Fund manager portal** (TBD): a web or decentralized client app that enables fund managers to create and administer tokenized funds.
 * **Trading infrastructure** (TBD): a suite of services that help fund managers access data, connect to exchanges, and execute cryptocurrency trades.
 
