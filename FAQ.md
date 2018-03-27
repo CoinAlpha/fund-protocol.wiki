@@ -28,7 +28,7 @@ Once shares have been allocated, the smart contract immediately deploys investor
 
 ### How do investors know that the fund valuation is accurate?
 
-On a daily basis, the smart contract utilizes the real-time value of the exchange portfolio to calculate the fund net asset value per share.  Since the initial Falcon fund only trades the 3 highest volume cryptocurrencies (Bitcoin, Ethereum and Litecoin), we believe that this valuation methodology reflects realizable market value.  Inputs, intermediate steps, and outputs are emitted as blockchain events, enabling full audibility afterwards.  In addition, each fund's trading activity and historical performance are available to fund investors via the Investor Portal.
+On a daily basis, the smart contract utilizes the real-time value of the exchange portfolio to calculate the fund net asset value per share.  Inputs, intermediate steps, and outputs are emitted as blockchain events, enabling full audibility afterwards.  In addition, each fund's trading activity and historical performance are available to fund investors via the Investor Portal.
 
 ### Is CoinAlpha hiring?
 
